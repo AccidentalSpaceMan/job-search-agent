@@ -1,0 +1,231 @@
+{
+  "profile": {
+    "name": "Alex Example",
+    "email": "you@example.com",
+    "phone": "555-555-0100",
+    "location": "Your City, ST",
+    "linkedin": "https://www.linkedin.com/in/your-profile/",
+    "github": "https://github.com/your-username",
+    "graduation": "May 2028",
+    "eligibility_note": "Summer 2027 is before their senior year."
+  },
+  "preferences": {
+    "roles": [
+      "Software Engineering Intern",
+      "Data Analyst Intern",
+      "Data Engineering Intern",
+      "Cybersecurity / Security Engineering Intern",
+      "Backend Intern",
+      "Android / Mobile Intern",
+      "Machine Learning Intern",
+      "Data Science Intern"
+    ],
+    "interests_note": "All of these areas are equally welcome — score purely on how qualified and competitive the candidate is.",
+    "locations": [
+      "Remote",
+      "New York, NY",
+      "Chicago, IL"
+    ],
+    "remote_ok": true,
+    "internship": true,
+    "full_time": false,
+    "min_salary": 0
+  },
+  "keywords": {
+    "must_have_any": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "summer 2027",
+      "winter 2027"
+    ],
+    "nice_to_have": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "Kotlin",
+      "Android",
+      "Firebase",
+      "data analysis",
+      "machine learning",
+      "backend",
+      "mobile"
+    ],
+    "exclude": [
+      "10+ years",
+      "15+ years",
+      "8+ years",
+      "7+ years",
+      "6+ years",
+      "5+ years",
+      "principal",
+      "security clearance required",
+      "full-time only"
+    ]
+  },
+  "sources": {
+    "greenhouse_boards": [
+      "anthropic",
+      "stripe",
+      "twilio",
+      "reddit",
+      "squarespace",
+      "coinbase",
+      "dropbox",
+      "samsara",
+      "gusto",
+      "brex",
+      "robinhood",
+      "duolingo",
+      "figma",
+      "mongodb",
+      "elastic",
+      "okta",
+      "datadog",
+      "cloudflare",
+      "pagerduty",
+      "klaviyo",
+      "lyft",
+      "discord",
+      "mixpanel",
+      "zscaler",
+      "wizinc",
+      "huntress",
+      "netskope",
+      "tanium",
+      "abnormalsecurity",
+      "recordedfuture",
+      "chainguard",
+      "coalition",
+      "bitwarden",
+      "bugcrowd",
+      "axonius",
+      "cribl",
+      "island",
+      "sumologic",
+      "tailscale",
+      "torq",
+      "expel"
+    ],
+    "simplify": {
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
+      "terms": [
+        "Summer 2027"
+      ],
+      "categories": [
+        "Software",
+        "Software Engineering",
+        "AI/ML/Data",
+        "Data Science, AI & Machine Learning"
+      ]
+    },
+    "lever_boards": [],
+    "workday_boards": [
+      {
+        "name": "Cardinal Health",
+        "url": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT"
+      },
+      {
+        "name": "Rockwell Automation",
+        "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers"
+      }
+    ],
+    "ashby_boards": [
+      "Notion",
+      "Linear",
+      "Vercel",
+      "Loom",
+      "Ramp",
+      "Watershed",
+      "PostHog",
+      "Raycast",
+      "Prefect",
+      "Hightouch",
+      "Causal",
+      "Ashby",
+      "Airbyte",
+      "Supabase",
+      "Merge",
+      "Resend",
+      "1password",
+      "Hackerone",
+      "Illumio",
+      "snyk",
+      "semgrep",
+      "vanta",
+      "drata",
+      "socure",
+      "Doppler"
+    ]
+  },
+  "ai": {
+    "model": "claude-sonnet-4-6",
+    "min_score_to_surface": 6,
+    "cover_letter_tone": "professional but conversational"
+  },
+  "auto_open": {
+    "enabled": true,
+    "count": 5
+  },
+  "resume_tailoring": {
+    "enabled": true,
+    "folder": "tailored_resumes",
+    "latex_template": "main.tex",
+    "allow_rewording": false,
+    "include_summary": false
+  },
+  "outreach": {
+    "enabled": true,
+    "school": "Your University"
+  },
+  "email_digest": {
+    "enabled": true,
+    "to": "",
+    "send_when_empty": false,
+    "reminder_count": 5
+  },
+  "followups": {
+    "enabled": true,
+    "remind_after_days": [
+      7,
+      14
+    ]
+  },
+  "skill_gaps": {
+    "enabled": true,
+    "every_days": 30,
+    "min_job_score": 4,
+    "top": 6
+  },
+  "manual_checks": {
+    "every_days": 7,
+    "sites": [
+      {
+        "name": "Google",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/?employment_type=INTERN"
+      },
+      {
+        "name": "Microsoft",
+        "url": "https://apply.careers.microsoft.com/careers?et=Internship"
+      },
+      {
+        "name": "Amazon",
+        "url": "https://www.amazon.jobs/content/en/career-programs/university/internships-for-students"
+      },
+      {
+        "name": "Meta",
+        "url": "https://www.metacareers.com/careerprograms/students"
+      },
+      {
+        "name": "Apple",
+        "url": "https://www.apple.com/careers/us/work-at-apple/students.html"
+      }
+    ]
+  },
+  "output": {
+    "csv_path": "applications.csv",
+    "cover_letters_folder": "cover_letters"
+  }
+}

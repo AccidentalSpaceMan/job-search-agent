@@ -1,0 +1,31 @@
+# Secrets — never commit
+.env
+env
+
+# Your data: the agent writes these as it runs. They're personal (your
+# applications, cover letters, resume), so they stay out of a public repo.
+# In your own PRIVATE copy, delete this block so the daily run can save them.
+resume.txt
+listings.json
+scored.json
+stale.json
+search_status.json
+applications.csv
+emailed.json
+outreach.json
+followups.json
+reminders.json
+skill_gaps.json
+skill_gaps.md
+cover_letters/
+tailored_resumes/
+interview_prep/
+
+# Local-only files
+__pycache__/
+*.pyc
+digest_preview.html
+opened.json
+outreach_catchup.html
+resume_preview/
+*.pdf

@@ -1,0 +1,41 @@
+name: Preview resume
+
+# Builds your LaTeX resume (original + a sample tailored order) and attaches
+# the PDFs to the run. Start it from the Actions tab or: gh workflow run preview-resume.yml
+on:
+  workflow_dispatch: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Cache LaTeX
+        uses: actions/cache@v6
+        with:
+          path: ~/.TinyTeX
+          key: tinytex-v1-${{ runner.os }}
+
+      - name: Install LaTeX (TinyTeX + the packages main.tex uses)
+        run: |
+          if [ ! -x "$HOME/.TinyTeX/bin/x86_64-linux/pdflatex" ]; then
+            wget -qO- "https://yihui.org/tinytex/install-bin-unix.sh" | sh
+            "$HOME/.TinyTeX/bin/x86_64-linux/tlmgr" install titlesec marvosym enumitem fancyhdr babel-english fontawesome5 preprint tools graphics hyperref xcolor
+          fi
+          echo "$HOME/.TinyTeX/bin/x86_64-linux" >> "$GITHUB_PATH"
+
+      - run: python preview_resume.py
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: resume-preview
+          path: resume_preview/*.pdf
